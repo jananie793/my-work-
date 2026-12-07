@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Janani E. | Graphic Design Portfolio</title>
+<meta name="description" content="Janani’s graphic design portfolio: logos, brochures, business cards, flyers, social media posters and mockups.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#F7F3FC;--paper:#fff;--ink:#2A1A47;--muted:#66587f;--violet:#5B33A8;--deep:#2F1766;--orchid:#9B6FE0;--lilac:#E3D6F6;--leaf:#8DC63F;--r:24px;--head:'Bricolage Grotesque','Trebuchet MS',sans-serif;--body:'DM Sans','Segoe UI',sans-serif}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth;scroll-padding-top:80px}
+body{font:400 1.0625rem/1.65 var(--body);color:var(--ink);background:var(--bg);overflow-x:hidden}
+h1,h2,h3{font-family:var(--head);line-height:1.05;letter-spacing:-.02em}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--orchid);outline-offset:3px;border-radius:8px}
+.wrap{width:min(1160px,100% - 40px);margin-inline:auto}
+section{padding:clamp(64px,10vw,120px) 0}
+.btn{display:inline-block;padding:.85em 1.7em;border-radius:99px;font-weight:700;text-decoration:none;border:2px solid var(--violet);transition:transform .2s,background .2s,color .2s;cursor:pointer;font-family:var(--body);font-size:1rem}
+.btn.solid{background:var(--violet);color:#fff}.btn.solid:hover{background:var(--deep);transform:translateY(-2px)}
+.btn.ghost{background:transparent;color:var(--violet)}.btn.ghost:hover{background:var(--lilac)}
+/* nav */
+header{position:fixed;inset:0 0 auto;z-index:20;background:rgba(247,243,252,.82);backdrop-filter:blur(12px);border-bottom:1px solid rgba(91,51,168,.1)}
+nav{display:flex;align-items:center;justify-content:space-between;height:68px}
+.logo{font:800 1.5rem var(--head);text-decoration:none;color:var(--violet)}
+.logo i{display:inline-block;width:.55em;height:.55em;background:var(--leaf);border-radius:50% 0 50% 50%;margin-left:3px}
+.links{display:flex;gap:6px;list-style:none;padding:0}
+.links a{display:block;padding:.45em 1em;border-radius:99px;text-decoration:none;font-weight:500;transition:background .2s}
+.links a:hover,.links a.on{background:var(--lilac);color:var(--violet)}
+.burger{display:none;background:none;border:0;width:44px;height:44px;cursor:pointer}
+.burger span{display:block;width:24px;height:2.5px;background:var(--violet);margin:5px auto;border-radius:2px;transition:.25s}
+/* hero */
+.hero{padding-top:130px;position:relative}
+.hero .wrap{display:grid;grid-template-columns:1.05fr .95fr;gap:40px;align-items:center}
+.hero h1{font-size:clamp(3.2rem,8.5vw,6.6rem);font-weight:800;color:var(--deep)}
+.hero h1 em{font-style:normal;color:var(--orchid)}
+.hero p.lead{font-size:1.2rem;color:var(--muted);max-width:30em;margin:24px 0 34px}
+.cta{display:flex;gap:14px;flex-wrap:wrap}
+.stage{position:relative;aspect-ratio:4/5;max-width:460px;width:100%;margin-inline:auto}
+.stage .waves{position:absolute;inset:-12% -22%;width:144%;height:124%;z-index:0}
+.arch{position:absolute;inset:6% 8% 0;border-radius:999px 999px 28px 28px;overflow:hidden;background:var(--lilac);box-shadow:0 30px 60px -25px rgba(47,23,102,.5);z-index:1}
+.arch img{width:100%;height:100%;object-fit:cover;object-position:50% 20%}
+.leaf{position:absolute;z-index:2;color:var(--leaf);width:70px}
+.leaf.a{left:-6%;bottom:12%;transform:rotate(-18deg)}.leaf.b{right:-3%;top:6%;transform:rotate(24deg) scaleX(-1);color:var(--orchid)}
+.chip{position:absolute;z-index:3;background:var(--paper);padding:.55em 1.1em;border-radius:99px;font-weight:700;font-size:.9rem;box-shadow:0 12px 30px -10px rgba(47,23,102,.4);display:flex;gap:8px;align-items:center}
+.chip:before{content:"";width:10px;height:10px;border-radius:50%;background:var(--leaf)}
+.chip.c1{left:-4%;top:30%}.chip.c2{right:-2%;bottom:16%}
+@keyframes up{from{opacity:0;transform:translateY(28px)}to{opacity:1;transform:none}}
+@keyframes pop{from{opacity:0;transform:scale(.88) translateY(30px)}to{opacity:1;transform:none}}
+.hero .in{animation:up .8s cubic-bezier(.2,.7,.2,1) both;animation-delay:calc(var(--i)*110ms)}
+.hero .stage{animation:pop 1s cubic-bezier(.2,.7,.2,1) .25s both}
+/* ribbon */
+.ribbon{background:var(--deep);color:#fff;overflow:hidden;padding:18px 0;margin-top:clamp(50px,8vw,90px);transform:rotate(-1.2deg);width:104%;margin-left:-2%}
+.track{display:flex;gap:46px;width:max-content;animation:slide 30s linear infinite;font:700 1.5rem var(--head)}
+.track span:after{content:"";display:inline-block;width:.5em;height:.5em;background:var(--leaf);border-radius:50% 0 50% 50%;margin-left:46px}
+@keyframes slide{to{transform:translateX(-50%)}}
+/* about */
+.about .wrap{display:grid;grid-template-columns:1fr 1fr;gap:clamp(30px,6vw,80px)}
+h2{font-size:clamp(2.2rem,5vw,3.6rem);font-weight:800;color:var(--deep);margin-bottom:20px}
+.about p{color:var(--muted);max-width:32em}
+.card{background:var(--paper);border-radius:var(--r);padding:28px;box-shadow:0 18px 40px -28px rgba(47,23,102,.45)}
+.card+.card{margin-top:20px}
+.card h3{font-size:1.3rem;margin-bottom:14px;color:var(--violet)}
+.tags{display:flex;flex-wrap:wrap;gap:10px;list-style:none;padding:0}
+.tags li{padding:.4em 1em;border-radius:99px;background:var(--lilac);font-weight:500;font-size:.95rem;transition:.2s}
+.tags li:hover{background:var(--violet);color:#fff;transform:translateY(-2px)}
+/* work */
+.work{background:var(--paper);border-radius:48px 48px 0 0}
+.sub{color:var(--muted);margin:-8px 0 30px}
+.tabs{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:34px}
+.tabs button{font:500 .95rem var(--body);padding:.55em 1.2em;border-radius:99px;border:2px solid var(--lilac);background:transparent;color:var(--ink);cursor:pointer;transition:.2s}
+.tabs button:hover{border-color:var(--orchid)}
+.tabs button[aria-pressed=true]{background:var(--violet);border-color:var(--violet);color:#fff}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:22px;align-items:start}
+.tile{position:relative;border-radius:var(--r);overflow:hidden;background:var(--bg);border:2px dashed var(--lilac);cursor:pointer;padding:0;display:block;width:100%;text-align:center;font:inherit;color:inherit;transition:transform .25s,border-color .25s}
+.tile:hover{transform:translateY(-4px);border-color:var(--orchid)}
+.tile.has{border:0}
+.tile img{width:100%;height:100%;object-fit:cover;display:block}
+/* New campaign poster gallery: preserve each poster's full artwork and proportions. */
+.tile.poster{aspect-ratio:3/4!important;background:#f7f3fc;border:1px solid rgba(91,51,168,.12);box-shadow:0 10px 28px -18px rgba(47,23,102,.5)}
+.tile.poster img{object-fit:contain;background:#f7f3fc;transition:transform .35s ease}
+.tile.poster:hover{box-shadow:0 20px 38px -20px rgba(47,23,102,.45)}
+.tile.poster:hover img{transform:scale(1.025)}
+.tile .ph{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;color:var(--muted);font-size:.9rem}
+.tile .ph b{font:700 1.15rem var(--head);color:var(--violet)}
+.tile .ph i{width:38px;height:38px;border-radius:50%;background:var(--lilac);position:relative;margin-bottom:6px}
+.tile .ph i:before,.tile .ph i:after{content:"";position:absolute;background:var(--violet);left:50%;top:50%;transform:translate(-50%,-50%)}
+.tile .ph i:before{width:16px;height:2.5px}.tile .ph i:after{width:2.5px;height:16px}
+.tile .cap{position:absolute;left:12px;bottom:12px;background:rgba(255,255,255,.92);padding:.2em .8em;border-radius:99px;font-size:.85rem;font-weight:700}
+.tile.feat{grid-column:1/-1;aspect-ratio:16/7!important}
+.grid .gap{grid-column:1/-1;margin-top:18px;font:700 1.5rem var(--head);color:var(--violet)}
+.hint{margin-top:26px;font-size:.92rem;color:var(--muted)}
+dialog{border:0;border-radius:var(--r);padding:0;max-width:min(92vw,900px);background:var(--paper);overflow:hidden}
+dialog::backdrop{background:rgba(31,13,66,.75);backdrop-filter:blur(4px)}
+dialog img{display:block;max-width:100%;max-height:80vh;margin:auto}
+dialog p{padding:14px 22px;font-weight:700}
+dialog button{position:absolute;top:12px;right:12px;width:40px;height:40px;border-radius:50%;border:0;background:#fff;font-size:1.3rem;cursor:pointer;color:var(--violet)}
+/* contact */
+.contact{background:var(--deep);color:#fff;position:relative;overflow:hidden}
+.contact h2{color:#fff;max-width:11em}
+.contact .wrap{display:grid;grid-template-columns:1fr 1fr;gap:50px;align-items:center;position:relative;z-index:1}
+.contact p{color:#d8c9f3;max-width:26em}
+.rows{list-style:none;padding:0;display:grid;gap:14px}
+.rows li{display:flex;justify-content:space-between;gap:16px;padding:18px 24px;background:rgba(255,255,255,.08);border-radius:18px;transition:.2s;flex-wrap:wrap}
+.rows li:hover{background:rgba(255,255,255,.16);transform:translateX(6px)}
+.rows span{color:#c4b0ea}.rows a,.rows em{font-style:normal;font-weight:700;text-decoration:none;word-break:break-all}
+.rows a:hover{color:var(--leaf)}
+.contact .bgleaf{position:absolute;right:-40px;bottom:-60px;width:300px;color:var(--orchid);opacity:.25;transform:rotate(-20deg)}
+footer{background:var(--deep);color:#b9a5e0;text-align:center;padding:24px;font-size:.9rem;border-top:1px solid rgba(255,255,255,.1)}
+@media(max-width:860px){
+.burger{display:block}
+.links{position:absolute;top:68px;left:0;right:0;flex-direction:column;background:var(--bg);padding:12px 20px 20px;border-bottom:1px solid var(--lilac);display:none}
+.links.open{display:flex}
+.hero .wrap,.about .wrap,.contact .wrap{grid-template-columns:1fr}
+.stage{max-width:360px;margin-top:20px}.stage .waves{inset:-8% -30%;width:160%}
+.tile.feat{aspect-ratio:4/3!important}
+}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="leaf" viewBox="0 0 60 200"><g fill="currentColor"><path d="M29 198C29 130 31 60 33 6" stroke="currentColor" stroke-width="3" fill="none"/><path d="M30 170C8 164 4 142 10 128C28 134 34 152 30 170Z"/><path d="M31 150C52 144 56 122 50 108C32 114 27 132 31 150Z"/><path d="M30 118C10 112 6 92 12 78C28 84 34 100 30 118Z"/><path d="M32 96C52 90 55 70 49 56C34 62 28 80 32 96Z"/><path d="M32 64C16 58 14 40 19 28C32 33 36 48 32 64Z"/><path d="M33 8C42 18 42 34 33 44C24 34 24 18 33 8Z"/></g></symbol></svg>
+
+<header><nav class="wrap" aria-label="Main">
+<a class="logo" href="#top" aria-label="Janani, home">Janani<i></i></a>
+<button class="burger" aria-label="Open menu" aria-expanded="false"><span></span><span></span></button>
+<ul class="links"><li><a href="#about">About</a></li><li><a href="#work">Projects</a></li><li><a href="#contact">Contact</a></li></ul>
+</nav></header>
+
+<main id="top">
+<section class="hero"><div class="wrap">
+<div>
+<h1 class="in" style="--i:0">Hi, I’m <em>Janani</em>, a graphic designer.</h1>
+<p class="lead in" style="--i:2">I design logos, posters, flyers and more, with visuals that look good and mean something.</p>
+<div class="cta in" style="--i:3"><a class="btn solid" href="#work">See my projects</a><a class="btn ghost" href="#contact">Contact me</a></div>
+</div>
+<div class="stage">
+<svg class="waves" viewBox="0 0 640 560" aria-hidden="true"><defs><linearGradient id="g1" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#C9AEF0"/><stop offset="1" stop-color="#7B4FD0"/></linearGradient></defs><path d="M640 0V150C560 200 470 250 400 330C330 410 250 470 120 480C70 484 20 470 0 450V0Z" fill="url(#g1)" opacity=".55"/><path d="M640 80C600 190 500 270 430 360C360 450 270 520 150 540C260 560 420 560 640 440Z" fill="#9B6FE0" opacity=".4"/></svg>
+<div class="arch"><img src="images/janani-portrait.png" alt="Portrait of Janani" width="640" height="800"></div>
+<svg class="leaf a" viewBox="0 0 60 200" aria-hidden="true"><use href="#leaf"/></svg>
+<svg class="leaf b" viewBox="0 0 60 200" aria-hidden="true"><use href="#leaf"/></svg>
+<div class="chip c1">Adobe Photoshop</div><div class="chip c2">Portfolio 2026</div>
+</div>
+</div>
+<div class="ribbon" aria-hidden="true"><div class="track" id="track"></div></div>
+</section>
+
+<section class="about" id="about"><div class="wrap">
+<div><h2>About me</h2><p>I’m a creative graphic designer with a passion for designing attractive and meaningful visuals. I enjoy creating different types of designs and exploring new creative ideas.</p></div>
+<div>
+<div class="card"><h3>Software skills</h3><ul class="tags"><li>Adobe Photoshop</li><li>MS Office</li></ul></div>
+<div class="card"><h3>Design skills</h3><ul class="tags"><li>Logo design</li><li>Poster design</li><li>Social media post design</li><li>Flyer design</li><li>Business card design</li><li>Mockup design</li></ul></div>
+</div></div></section>
+
+<section class="work" id="work"><div class="wrap">
+<h2>My projects</h2><p class="sub">A collection of my creative work</p>
+<div class="tabs" id="tabs" role="group" aria-label="Filter projects"></div>
+<div class="grid" id="grid"></div>
+
+</div></section>
+
+<section class="contact" id="contact">
+<svg class="bgleaf" viewBox="0 0 60 200" aria-hidden="true"><use href="#leaf"/></svg>
+<div class="wrap">
+<div><h2>Let’s create something together</h2><p>Have a logo, poster or flyer in mind? Send me a message and tell me about your idea.</p></div>
+<ul class="rows" id="rows"></ul>
+</div></section>
+</main>
+<footer>© 2026 Janani. Graphic design portfolio.</footer>
+<dialog id="lb"><button aria-label="Close preview">×</button><img alt=""><p></p></dialog>
+<input type="file" accept="image/*" id="pick" hidden>
+
+<script>
+/* ===== EDIT HERE ===== */
+const CONTACT={email:'jananie793@gmail.com',whatsapp:'8807980911',instagram:'jananie_graphicdesigning_',linkedin:'https://www.linkedin.com/in/janani-e-03629a426?utm_source=share_via&utm_content=profile&utm_medium=member_android'};
+const CATS=[
+ {id:'logo',name:'Logo design',count:4,ratio:'1/1',images:['images/logo 1.jpg','images/logo 2.jpg','images/logo 3.jpg','images/logo 4 .jpg']},
+ {id:'brochure',name:'Brochure design',count:3,ratio:'3/4',images:['images/Brochure 1.jpg','images/Brochure 2.jpg','images/brochure 3.jpg']},
+ {id:'card',name:'Business card design',count:4,ratio:'7/4',images:['images/business card 1.jpg','images/business card 1 (2).jpg','images/business card 2 (1).JPG','images/business card 2 (2).jpg']},
+ {id:'flyer',name:'Ad flyer design',count:1,ratio:'3/4',images:['images/flyer 1.jpg']},
+ {id:'social',name:'Social media posters',count:5,ratio:'1/1',images:['images/social media 1 (1).jpg','images/social media 2 (2).jpg','images/social media 3 (4).jpg','images/social media 4.jpg','images/social media 5 (3).jpg']},
+ {id:'mockup',name:'Mockup presentation',count:2,ratio:'4/3',images:['images/mockup 1.jpg','images/mockup 2.jpg']},
+ {id:'campaign',name:'Velora campaign posters',count:7,ratio:'3/4',images:[...Array.from({length:7},(_,i)=>`images/velora-poster-${i+1}.png`)]}
+];
+const $=s=>document.querySelector(s),grid=$('#grid'),lb=$('#lb'),pick=$('#pick');
+let filter='all',target=null;
+const skills=['Logo design','Poster design','Social media posts','Flyer design','Business cards','Mockup design'];
+$('#track').innerHTML=[...skills,...skills,...skills,...skills].map(s=>`<span>${s}</span>`).join('');
+
+function tile(src,label,ratio,cls=''){
+ const b=document.createElement('button');b.className='tile '+cls;b.style.aspectRatio=ratio;b.type='button';
+ const set=u=>{b.classList.add('has');b.innerHTML=`<img src="${u}" alt="${label}" loading="lazy"><span class="cap">${label}</span>`;b.dataset.src=u};
+ if(src){set(src);if(label.startsWith('Velora campaign'))b.classList.add('poster')}else b.innerHTML=`<span class="ph"><i></i><b>${label}</b>Add your design</span>`;
+ b.onclick=()=>{if(b.dataset.src){lb.querySelector('img').src=b.dataset.src;lb.querySelector('img').alt=label;lb.querySelector('p').textContent=label;lb.showModal()}else{target={set};pick.click()}};
+ return b;
+}
+pick.onchange=()=>{const f=pick.files[0];if(f&&target)target.set(URL.createObjectURL(f));pick.value=''};
+function render(){
+ grid.innerHTML='';
+ CATS.filter(c=>filter==='all'||c.id===filter).forEach(c=>{
+  if(filter==='all'){const h=document.createElement('h3');h.className='gap';h.textContent=c.name;grid.append(h)}
+  const n=Math.max(c.count,c.images.length);
+  for(let i=0;i<n;i++)grid.append(tile(c.images[i]||'',`${c.name.replace(/ design| presentation/,'')} ${i+1}`,c.ratio));
+ });
+}
+const tabs=$('#tabs');
+[{id:'all',name:'All work'},...CATS].forEach(c=>{
+ const b=document.createElement('button');b.textContent=c.name;b.setAttribute('aria-pressed',c.id==='all');
+ b.onclick=()=>{filter=c.id;tabs.querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed',x===b));render()};
+ tabs.append(b);
+});
+render();
+lb.onclick=e=>{if(e.target===lb||e.target.tagName==='BUTTON')lb.close()};
+/* contact */
+const mk={email:v=>'mailto:'+v,whatsapp:v=>'https://wa.me/'+v.replace(/\D/g,''),instagram:v=>v.startsWith('http')?v:'https://instagram.com/'+v.replace('@',''),linkedin:v=>v.startsWith('http')?v:'https://linkedin.com/in/'+v};
+const lab={email:'Email',whatsapp:'WhatsApp',instagram:'Instagram',linkedin:'LinkedIn'};
+$('#rows').innerHTML=Object.keys(lab).map(k=>{const v=CONTACT[k];return `<li><span>${lab[k]}</span>${/^x+$/i.test(v)?`<em>${v}</em>`:`<a href="${mk[k](v)}" target="_blank" rel="noopener">${v}</a>`}</li>`}).join('');
+/* nav */
+const burger=$('.burger'),links=$('.links');
+burger.onclick=()=>{const o=links.classList.toggle('open');burger.setAttribute('aria-expanded',o)};
+links.onclick=e=>{if(e.target.tagName==='A')links.classList.remove('open')};
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)links.querySelectorAll('a').forEach(a=>a.classList.toggle('on',a.hash==='#'+e.target.id))}),{rootMargin:'-45% 0px -50%'});
+document.querySelectorAll('main section[id]').forEach(s=>io.observe(s));
+</script>
+</body>
+</html>
